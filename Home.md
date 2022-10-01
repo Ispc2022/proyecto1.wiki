@@ -3,3 +3,12 @@
 Bienvenidos a Nuestro proyecto
 
 ![](https://media.tenor.com/Y-SWmQ_IJKQAAAAC/mega-man-megaman-accords.gif)
+
+<html>
+<body>
+
+
+<img src="mifoto.jpg" width="100" height="100" />
+
+</body>
+</html>
