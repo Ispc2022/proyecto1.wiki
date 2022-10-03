@@ -1,0 +1,1 @@
+Nos reunimos para ultimar detalles del proyecto
