@@ -10,10 +10,12 @@ Del Sprin 0:
 * Lograr documentar el proyecto mediante en IEEE 830 para el cliente.
 
 Del Sprint 1:
+
 **Frontend**
 * Estructura HTML, semántica y estilos CSS
 * Navegabilidad - Links funcionales. Responsive
 * BOOTSTRAP
+
 **Backend:** 
 * Modelado de DB. DER, Modelo Relacional. 
 * Abstracción y Modularización en MVC (consultar los videos del Módulo Programador Full Stack - Backend: Libro de Introducción a la programación en python)
