@@ -1,6 +1,6 @@
 ## Planing Sprint 1 
 
-Se realizó una reunió el 5 de septiembre, donde se plasmaron las pautas, tanto de las correcciones del sprint 0 como del inicio del sprint 1 y se delegaron tareas específicas con un tiempo específico a cada integrante.
+Se realizó una reunión el 5 de septiembre, donde se plasmaron las pautas, tanto de las correcciones del sprint 0 como del inicio del sprint 1 y se delegaron tareas específicas con un tiempo específico a cada integrante.
 Los objetivos son 
 
 ### Del Sprin 0:
