@@ -3,13 +3,13 @@
 Se realizó una reunió el 5 de septiembre, donde se plasmaron las pautas, tanto de las correcciones del sprint 0 como del inicio del sprint 1 y se delegaron tareas específicas con un tiempo específico a cada integrante.
 Los objetivos son 
 
-Del Sprin 0:
+### Del Sprin 0:
 * Lograr agregar Milestone por Sprints
 * Lograr crear Wiki con registro de ceremonias (preview, daily, review, retrospective) y novedades del equipo.
 * Asignar y distribuir las  isuees a cada miembro del equipo
 * Lograr documentar el proyecto mediante en IEEE 830 para el cliente.
 
-Del Sprint 1:
+### Del Sprint 1:
 
 **Frontend**
 * Estructura HTML, semántica y estilos CSS
