@@ -1,7 +1,7 @@
 ## Planning:
 Se realizó una reunión de inicio el 19 de octubre, donde se plasmaron las pautas, tanto de las correcciones del sprint 1 como del inicio del  sprint 2 y se delegaron tareas específicas con un tiempo específico a cada integrante.
 
-Del Sprint 1:
+Del Sprint 1
 -Modelado de DB. DER, Modelo Relacional. 
 
 Del Sprint 2
