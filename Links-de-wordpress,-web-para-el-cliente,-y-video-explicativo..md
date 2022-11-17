@@ -9,7 +9,7 @@
                             email= admin@parkingsetting.com
                             clave= 123admin123
 
-## **hubo bajas en el equipo (4)**
+## **Hubo 4 bajas en el equipo**
 los integrantes que participamos fuimos (6) todos supervisamos cada sector del trabajo pero nos dividimos las areas de la siguiente forma:
 
 Schenfeld Silvia: Backend y Base de datos
