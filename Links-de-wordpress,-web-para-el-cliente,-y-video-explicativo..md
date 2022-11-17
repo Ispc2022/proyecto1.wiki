@@ -12,9 +12,9 @@
 ## **Hubo 4 bajas en el equipo**
 los integrantes que participamos fuimos (6) todos supervisamos cada sector del trabajo pero nos dividimos las areas de la siguiente forma:
 
-Schenfeld Silvia: Backend y Base de datos
-Schenfeld Priscila : Backend y Base de datos
-Guazzetti Emiliano: Frontend y Scrum Master
-Fernandez Claudio: Frontend y Recompilacion de datos necesarios para cada etapa.
-Corraro Florencia: Diagramas, Documentar en github y soporte general.
-Guevara Emanuel : Wordpress y soporte general
+* 1. Schenfeld Silvia: Backend y Base de datos
+* 1. Schenfeld Priscila : Backend y Base de datos
+* 1. Guazzetti Emiliano: Frontend y Scrum Master
+* 1. Fernandez Claudio: Frontend y Recompilacion de datos necesarios para cada etapa.
+* 1. Corraro Florencia: Diagramas, Documentar en github y soporte general.
+* 1. Guevara Emanuel : Wordpress y soporte general
