@@ -1,11 +1,8 @@
-**# LINK DEL VIDEO DE MUESTRA GENERAL DE NUESTRO TRABAJO**. https://youtu.be/fR-ljV_qZlU
+**LINK DEL VIDEO DE MUESTRA GENERAL DE NUESTRO TRABAJO** https://youtu.be/fR-ljV_qZlU
 
-**# sitio web de nuestra empresa de desarrollo web **https://digitalsolutions.ar 
+**sitio web de nuestra empresa de desarrollo web** https://digitalsolutions.ar 
 
-
-**# sitio web de nuestro proyecto** parkingsetting :
-
-    http://parkingsetting.com.digitalsolutions.ar
+**sitio web de nuestro proyecto parkingsetting** :http://parkingsetting.com.digitalsolutions.ar
 
                     **### para ingresar:**
 
